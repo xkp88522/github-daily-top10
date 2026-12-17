@@ -45,8 +45,9 @@
     .title a:hover { color: var(--accent); text-decoration: underline; }
     .tags { display: flex; gap: 8px; font-size: 0.78rem; color: var(--muted); }
     .tag { border: 1px solid var(--border); border-radius: 999px; padding: 2px 8px; }
-    .desc { font-size: 0.9rem; color: var(--text); }
-    .sub { font-size: 0.83rem; color: var(--muted); }
+    .desc { font-size: 0.94rem; font-weight: 600; color: var(--text); }
+    .detail { font-size: 0.87rem; color: var(--text); opacity: 0.92; background: rgba(56,189,248,0.06); padding: 8px 10px; border-radius: 8px; border-left: 3px solid var(--accent); }
+    .sub { font-size: 0.84rem; color: var(--muted); }
     .empty { text-align: center; padding: 40px; color: var(--muted); }
   </style>
 </head>
@@ -86,7 +87,7 @@
       const list = currentRepos.filter(r => {
         if (lang && r.language !== lang) return false;
         if (!q) return true;
-        return [r.name, r.description, r.summary_zh, r.why_hot_zh, r.use_case_zh].join(" ").toLowerCase().includes(q);
+        return [r.name, r.description, r.summary_zh, r.detail_zh, r.why_hot_zh, r.applications_zh, r.use_case_zh].join(" ").toLowerCase().includes(q);
       });
       if (!list.length) {
         grid.innerHTML = '<div class="empty">沒有符合條件的專案。</div>';
@@ -104,8 +105,9 @@
             <span class="tag">★ ${esc(r.total_stars)}</span>
           </div>
           <div class="desc">${esc(r.summary_zh || r.description || "（無簡介）")}</div>
-          ${r.why_hot_zh ? `<div class="sub">💡 <b>亮點：</b>${esc(r.why_hot_zh)}</div>` : ""}
-          ${r.use_case_zh ? `<div class="sub">🛠 <b>用途：</b>${esc(r.use_case_zh)}</div>` : ""}
+          ${r.detail_zh ? `<div class="detail"><b>📖 詳細介紹：</b>${esc(r.detail_zh)}</div>` : ""}
+          ${r.why_hot_zh ? `<div class="sub">💡 <b>熱門原因：</b>${esc(r.why_hot_zh)}</div>` : ""}
+          ${(r.applications_zh || r.use_case_zh) ? `<div class="sub">🛠 <b>應用方面：</b>${esc(r.applications_zh || r.use_case_zh)}</div>` : ""}
         </article>
       `).join("");
     }

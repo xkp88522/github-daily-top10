@@ -85,10 +85,12 @@ def summarize_with_gemini(repos: list[dict], api_key: str) -> dict[str, dict]:
     ]
     prompt = (
         "你是一位資深軟體工程師與技術編輯。請根據以下 GitHub 今日熱門 Top 10 專案資料，"
-        "為每個專案產出繁體中文（台灣用語）摘要。請只輸出 JSON 陣列，格式如下：\n"
-        '[{"name": "owner/repo", "summary": "一句話白話說明這專案做什麼(40字內)", '
-        '"why_hot": "為什麼熱門／解決什麼痛點(45字內)", '
-        '"use_case": "適合什麼人或什麼情境使用(35字內)"}]\n\n'
+        "為每個專案產出詳細的繁體中文（台灣用語）介紹與應用分析。請只輸出 JSON 陣列，格式如下：\n"
+        '[{"name": "owner/repo", '
+        '"summary": "一句話核心定位(35字內)", '
+        '"detail": "詳細介紹專案在做什麼、核心技術與特色功能(80~120字)", '
+        '"why_hot": "為什麼今日爆紅／解決什麼痛點(45字內)", '
+        '"applications": "具體應用方面（列舉 2~3 個實際可落地的使用場景，約 60~90字）"}]\n\n'
         f"資料：\n{json.dumps(compact, ensure_ascii=False)}"
     )
     endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
@@ -142,8 +144,9 @@ def main():
             for r in repos:
                 zh = zh_map.get(r["name"], {})
                 r["summary_zh"] = zh.get("summary", "")
+                r["detail_zh"] = zh.get("detail", "")
                 r["why_hot_zh"] = zh.get("why_hot", "")
-                r["use_case_zh"] = zh.get("use_case", "")
+                r["applications_zh"] = zh.get("applications", "") or zh.get("use_case", "")
             print("已完成 Gemini 繁體中文摘要")
         except Exception as e:
             print(f"[警告] Gemini 摘要失敗，改以原文顯示：{e}")
