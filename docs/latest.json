@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T11:32:00+08:00",
+  "generated_at": "2026-12-17T11:35:12+08:00",
   "count": 10,
   "repos": [
     {
@@ -8,130 +8,90 @@
       "name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "language": "JavaScript",
-      "total_stars": "10,249",
+      "total_stars": "10,266",
       "stars_today": "620 stars today",
-      "description": "OpenAI Plugins",
-      "summary_zh": "OpenAI 官方釋出的外掛（Plugins）集合與擴充範本",
-      "detail_zh": "由 OpenAI 官方維護的 JavaScript 外掛儲存庫，提供標準化外掛定義、工具呼叫介面與整合範例，方便開發者替 AI 代理或應用快速擴充外部服務能力。",
-      "why_hot_zh": "官方外掛生態系更新與開發者整合需求大增",
-      "applications_zh": "1. 為 AI 助理串接第三方 API 工具；2. 作為自訂 AI 外掛與 MCP/Tool 開發的標準參考範本。"
+      "description": "OpenAI Plugins"
     },
     {
       "rank": 2,
       "name": "danieldaeschle/rusty-teams",
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "language": "Rust",
-      "total_stars": "2,667",
+      "total_stars": "2,673",
       "stars_today": "825 stars today",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "summary_zh": "用 Rust 打造的極速原生 Microsoft Teams 聊天客戶端",
-      "detail_zh": "針對官方 Electron 版 Teams 吃記憶體與卡頓痛點所開發的輕量級原生桌面客戶端，採用 Rust 編寫，啟動速度更快、系統資源佔用大幅降低。",
-      "why_hot_zh": "解決官方 Teams 過於肥大耗記憶體的長期痛點",
-      "applications_zh": "1. 上班族日常低資源佔用收發 Teams 訊息；2. 學習 Rust 桌面應用與通訊協定整合的實戰範例。"
+      "description": "A fast, native Microsoft Teams chat client."
     },
     {
       "rank": 3,
       "name": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "language": "TypeScript",
-      "total_stars": "108,759",
+      "total_stars": "108,793",
       "stars_today": "2,118 stars today",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "summary_zh": "HeyGen 開源的「寫 HTML 就能渲染成 MP4」AI 影片剪輯器",
-      "detail_zh": "由 HeyGen 推出的開源 AI 影片剪輯工具，支援直接用 HTML 撰寫畫面時間軸並渲染輸出 MP4，也能搭配 Claude Code、Codex 或免費 Studio App 自動剪輯與重製影片。",
-      "why_hot_zh": "單日暴增 2,118 顆星，結合 AI 寫程式直接生成/剪輯影片",
-      "applications_zh": "1. AI 自動生成教學影片、簡報動畫與短影音；2. 用網頁技術批次程式化剪輯與套版輸出 MP4。"
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
     },
     {
       "rank": 4,
       "name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "language": "HTML",
-      "total_stars": "71,466",
+      "total_stars": "71,489",
       "stars_today": "753 stars today",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "summary_zh": "從 Vibe Coding 進階到 Agentic 工程的 Claude Code 實戰指南",
-      "detail_zh": "系統化整理 Claude Code 與 AI 寫程式的實務最佳實踐，涵蓋提示詞架構、規則檔設計、工作流拆解與除錯紀律，幫助開發者穩定控管大型專案品質。",
-      "why_hot_zh": "AI 寫程式進入 Agentic 工程化時代，高星實戰手冊持續受推崇",
-      "applications_zh": "1. 建立團隊或個人的 AI 程式開發規範；2. 提升複雜專案自動化開發與重構的成功率。"
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect"
     },
     {
       "rank": 5,
       "name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "language": "Shell",
-      "total_stars": "349,773",
+      "total_stars": "349,791",
       "stars_today": "1,313 stars today",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "summary_zh": "資深工程師實戰用 AI Agent Skills 技能包精選",
-      "detail_zh": "知名 TypeScript 講師 Matt Pocock 公開自己日常使用的 `.agents` 技能清單，包含可重複使用的工程流程、測試檢核與開發輔助技能，開箱即用。",
-      "why_hot_zh": "Agent Skills 生態系爆發，可直接複製套用到自己的 AI 代理",
-      "applications_zh": "1. 直接匯入成為 Antigravity / Claude Code 等代理的個人技能；2. 參考如何撰寫高品質可複用 Skill。"
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
     },
     {
       "rank": 6,
       "name": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "language": "Python",
-      "total_stars": "18,101",
+      "total_stars": "18,123",
       "stars_today": "2,614 stars today",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "summary_zh": "專為紅隊滲透測試設計的自主型 AI 資安代理（Red Team Agent）",
-      "detail_zh": "以 Python 建置的自動化紅隊演練代理工具，能自主執行資訊蒐集、弱點偵測與滲透測試流程，協助資安人員加速模擬攻擊與防禦驗證。",
-      "why_hot_zh": "單日衝上 2,614 顆星，自動化 AI 紅隊測試需求極高",
-      "applications_zh": "1. 企業授權環境下的自動化弱點掃描與滲透演練；2. 資安團隊驗證防禦規則與監控告警靈敏度。"
+      "description": "Autonomous Hacking Agent for Red Team"
     },
     {
       "rank": 7,
       "name": "Zaneris/passenger",
       "url": "https://github.com/Zaneris/passenger",
       "language": "C#",
-      "total_stars": "1,928",
+      "total_stars": "1,933",
       "stars_today": "523 stars today",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "summary_zh": "跨平台開源 C# / .NET 整合開發環境（內建熱重載與 MCP Server）",
-      "detail_zh": "使用 Avalonia 打造的跨平台（Windows/macOS/Linux）開源 C# IDE，整合 Roslyn 編輯器、支援 Hot Reload 的除錯器、CPU/記憶體效能分析器，並內建 MCP Server 給 AI 代理操作。",
-      "why_hot_zh": "輕量跨平台且原生內建 MCP Server，讓 AI 能直接協作 .NET 開發",
-      "applications_zh": "1. 取代肥大 IDE 進行 Windows/跨平台 C# 與 WPF/Avalonia 開發；2. 透過內建 MCP 讓 AI 代理協助除錯與效能分析。"
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
     },
     {
       "rank": 8,
       "name": "horizon-rust/horizon",
       "url": "https://github.com/horizon-rust/horizon",
       "language": "Rust",
-      "total_stars": "14,885",
+      "total_stars": "14,892",
       "stars_today": "1,040 stars today",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "summary_zh": "使用 Rust 語言從頭重寫的 Minecraft（麥塊）引擎專案",
-      "detail_zh": "嘗試以記憶體安全與高效能著稱的 Rust 語言重寫 Minecraft 26.3 核心，探索在更低資源消耗與高併發架構下運行麥塊世界與伺服器。",
-      "why_hot_zh": "經典遊戲 Rust 重寫專案話題度高，單日新增破千星",
-      "applications_zh": "1. 研究體素遊戲引擎與 Rust 網路同步架構；2. 關注高效能開源 Minecraft 相容伺服器／客戶端發展。"
+      "description": "Minecraft 26.3 rewritten in Rust."
     },
     {
       "rank": 9,
       "name": "jamwithai/production-agentic-rag-course",
       "url": "https://github.com/jamwithai/production-agentic-rag-course",
       "language": "Python",
-      "total_stars": "10,963",
+      "total_stars": "10,974",
       "stars_today": "173 stars today",
-      "description": "Production-ready Agentic RAG course in Python",
-      "summary_zh": "實戰級（Production-ready）Agentic RAG 知識庫完整課程與範例",
-      "detail_zh": "以 Python 撰寫的進階 RAG（檢索增強生成）實戰教學專案，著重「正式上線等級」的自主檢索代理、文件切分、評估指標與系統架構設計。",
-      "why_hot_zh": "企業導入 AI 知識庫最缺正式上線的穩定架構教學",
-      "applications_zh": "1. 建置公司或個人「第二大腦／教材知識庫」AI 問答系統；2. 學習如何評估與優化 RAG 檢索準確率。"
+      "description": ""
     },
     {
       "rank": 10,
       "name": "vllm-project/vllm-ascend",
       "url": "https://github.com/vllm-project/vllm-ascend",
       "language": "Python",
-      "total_stars": "3,387",
+      "total_stars": "3,392",
       "stars_today": "6 stars today",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "summary_zh": "vLLM 推論引擎在華為昇騰（Ascend）硬體上的官方社群外掛",
-      "detail_zh": "由 vLLM 社群維護的硬體適配外掛，讓主流開源大型語言模型高速推論框架 vLLM 能夠在華為 Ascend NPU 晶片上順利部署與加速運算。",
-      "why_hot_zh": "vLLM 跨硬體生態擴展，支援非 NVIDIA 算力平台部署",
-      "applications_zh": "1. 企業或研究單位在 Ascend NPU 環境部署地端 LLM 服務；2. 參考 vLLM 硬體後端外掛的架構實作。"
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend"
     }
   ]
 }
