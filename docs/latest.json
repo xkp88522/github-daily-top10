@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T13:30:45+08:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:24:49+08:00",
   "count": 10,
   "repos": [
     {
       "rank": 1,
-      "name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "language": "Shell",
-      "total_stars": "352,232",
-      "stars_today": "1,243 stars today",
-      "description": "Skills for Real Engineers. Straight from my .agents directory."
+      "name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "language": "Python",
+      "total_stars": "3,163",
+      "stars_today": "351 stars today",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
     },
     {
       "rank": 2,
       "name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "language": "TypeScript",
-      "total_stars": "4,239",
-      "stars_today": "677 stars today",
+      "total_stars": "5,569",
+      "stars_today": "1,319 stars today",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent."
     },
     {
       "rank": 3,
-      "name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "language": "JavaScript",
-      "total_stars": "12,079",
-      "stars_today": "1,136 stars today",
-      "description": "OpenAI Plugins"
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "language": "Python",
+      "total_stars": "52,261",
+      "stars_today": "91 stars today",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
     },
     {
       "rank": 4,
-      "name": "php/php-src",
-      "url": "https://github.com/php/php-src",
-      "language": "C",
-      "total_stars": "42,004",
-      "stars_today": "24 stars today",
-      "description": "The PHP Interpreter"
+      "name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "language": "JavaScript",
+      "total_stars": "518",
+      "stars_today": "21 stars today",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
     },
     {
       "rank": 5,
-      "name": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "language": "Python",
-      "total_stars": "6,661",
-      "stars_today": "718 stars today",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions"
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "language": "Shell",
+      "total_stars": "353,203",
+      "stars_today": "1,170 stars today",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
     },
     {
       "rank": 6,
       "name": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
       "language": "Python",
-      "total_stars": "65,896",
-      "stars_today": "719 stars today",
+      "total_stars": "66,260",
+      "stars_today": "382 stars today",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
     },
     {
       "rank": 7,
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "language": "HTML",
-      "total_stars": "73,723",
-      "stars_today": "1,184 stars today",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect"
-    },
-    {
-      "rank": 8,
-      "name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "language": "Shell",
-      "total_stars": "340,524",
-      "stars_today": "712 stars today",
-      "description": "An agentic skills framework & software development methodology that works."
-    },
-    {
-      "rank": 9,
-      "name": "unitycatalog/unitycatalog",
-      "url": "https://github.com/unitycatalog/unitycatalog",
-      "language": "Java",
-      "total_stars": "4,093",
-      "stars_today": "68 stars today",
-      "description": "Open, Multi-modal Catalog for Data & AI"
-    },
-    {
-      "rank": 10,
       "name": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "language": "Rust",
-      "total_stars": "10,666",
-      "stars_today": "24 stars today",
+      "total_stars": "11,185",
+      "stars_today": "595 stars today",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+      "rank": 8,
+      "name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "language": "Python",
+      "total_stars": "4,173",
+      "stars_today": "304 stars today",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
+    },
+    {
+      "rank": 9,
+      "name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "language": "C",
+      "total_stars": "24,901",
+      "stars_today": "77 stars today",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
+    },
+    {
+      "rank": 10,
+      "name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "language": "Python",
+      "total_stars": "15,840",
+      "stars_today": "299 stars today",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
     }
   ]
 }
