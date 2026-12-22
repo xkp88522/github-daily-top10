@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T14:52:52+08:00",
+  "count": 10,
+  "repos": [
+    {
+      "rank": 1,
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "language": "Python",
+      "total_stars": "53,703",
+      "stars_today": "753 stars today",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+    },
+    {
+      "rank": 2,
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "total_stars": "9,414",
+      "stars_today": "1,926 stars today",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+    },
+    {
+      "rank": 3,
+      "name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "language": "Python",
+      "total_stars": "7,242",
+      "stars_today": "1,839 stars today",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+    },
+    {
+      "rank": 4,
+      "name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "language": "TypeScript",
+      "total_stars": "4,368",
+      "stars_today": "1,134 stars today",
+      "description": "The #1 Open Source Pentest Harness"
+    },
+    {
+      "rank": 5,
+      "name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "language": "Python",
+      "total_stars": "133,581",
+      "stars_today": "1,640 stars today",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+    },
+    {
+      "rank": 6,
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "language": "Rust",
+      "total_stars": "12,773",
+      "stars_today": "793 stars today",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+      "rank": 7,
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "language": "Python",
+      "total_stars": "41,920",
+      "stars_today": "311 stars today",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\""
+    },
+    {
+      "rank": 8,
+      "name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "language": "Python",
+      "total_stars": "12,097",
+      "stars_today": "678 stars today",
+      "description": "the LLM vulnerability scanner"
+    },
+    {
+      "rank": 9,
+      "name": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "language": "Python",
+      "total_stars": "5,847",
+      "stars_today": "115 stars today",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity."
+    },
+    {
+      "rank": 10,
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "language": "JavaScript",
+      "total_stars": "326,441",
+      "stars_today": "616 stars today",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+    }
+  ]
+}
