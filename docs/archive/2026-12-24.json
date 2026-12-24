@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:29:44+08:00",
+  "count": 10,
+  "repos": [
+    {
+      "rank": 1,
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "language": "Python",
+      "total_stars": "29,751",
+      "stars_today": "14 stars today",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
+    },
+    {
+      "rank": 2,
+      "name": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "language": "Python",
+      "total_stars": "30,291",
+      "stars_today": "34 stars today",
+      "description": "Data validation using Python type hints"
+    },
+    {
+      "rank": 3,
+      "name": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "language": "Java",
+      "total_stars": "34,496",
+      "stars_today": "17 stars today",
+      "description": "Apache Kafka - A distributed event streaming platform"
+    },
+    {
+      "rank": 4,
+      "name": "solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
+      "language": "TypeScript",
+      "total_stars": "37,238",
+      "stars_today": "1 star today",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces."
+    },
+    {
+      "rank": 5,
+      "name": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "language": "JavaScript",
+      "total_stars": "90,279",
+      "stars_today": "24 stars today",
+      "description": "web development for the rest of us"
+    },
+    {
+      "rank": 6,
+      "name": "golang/go",
+      "url": "https://github.com/golang/go",
+      "language": "Go",
+      "total_stars": "138,445",
+      "stars_today": "45 stars today",
+      "description": "The Go programming language"
+    },
+    {
+      "rank": 7,
+      "name": "dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "language": "C++",
+      "total_stars": "29,205",
+      "stars_today": "5 stars today",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow"
+    },
+    {
+      "rank": 8,
+      "name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "language": "Python",
+      "total_stars": "99,464",
+      "stars_today": "55 stars today",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs"
+    },
+    {
+      "rank": 9,
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "language": "TypeScript",
+      "total_stars": "215,246",
+      "stars_today": "139 stars today",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+    },
+    {
+      "rank": 10,
+      "name": "electron/electron",
+      "url": "https://github.com/electron/electron",
+      "language": "C++",
+      "total_stars": "124,569",
+      "stars_today": "17 stars today",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS"
+    }
+  ]
+}
