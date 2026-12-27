@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:09:43+08:00",
+  "count": 10,
+  "repos": [
+    {
+      "rank": 1,
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "language": "Python",
+      "total_stars": "19,922",
+      "stars_today": "1,276 stars today",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+    },
+    {
+      "rank": 2,
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "total_stars": "8,217",
+      "stars_today": "512 stars today",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+      "rank": 3,
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "language": "Python",
+      "total_stars": "173,264",
+      "stars_today": "1,299 stars today",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "rank": 4,
+      "name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "language": "C++",
+      "total_stars": "15,461",
+      "stars_today": "207 stars today",
+      "description": "Google's Operations Research tools:"
+    },
+    {
+      "rank": 5,
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "language": "Python",
+      "total_stars": "13,223",
+      "stars_today": "1,380 stars today",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+      "rank": 6,
+      "name": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "language": "TypeScript",
+      "total_stars": "11,079",
+      "stars_today": "253 stars today",
+      "description": ""
+    },
+    {
+      "rank": 7,
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "language": "TypeScript",
+      "total_stars": "26,969",
+      "stars_today": "938 stars today",
+      "description": "The Open Standard for Generative UI"
+    },
+    {
+      "rank": 8,
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "language": "Go",
+      "total_stars": "61,988",
+      "stars_today": "433 stars today",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+    },
+    {
+      "rank": 9,
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "language": "JavaScript",
+      "total_stars": "10,893",
+      "stars_today": "740 stars today",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+    },
+    {
+      "rank": 10,
+      "name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "language": "Python",
+      "total_stars": "6,608",
+      "stars_today": "906 stars today",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0."
+    }
+  ]
+}
