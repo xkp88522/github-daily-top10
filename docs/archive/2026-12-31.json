@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T14:57:45+08:00",
+  "count": 10,
+  "repos": [
+    {
+      "rank": 1,
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "language": "TypeScript",
+      "total_stars": "33,263",
+      "stars_today": "2,574 stars today",
+      "description": "Cursor plugin specification and official plugins"
+    },
+    {
+      "rank": 2,
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "total_stars": "15,148",
+      "stars_today": "2,326 stars today",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+      "rank": 3,
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "language": "Shell",
+      "total_stars": "362,767",
+      "stars_today": "1,689 stars today",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "rank": 4,
+      "name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "language": "Python",
+      "total_stars": "46,931",
+      "stars_today": "495 stars today",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
+    },
+    {
+      "rank": 5,
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "language": "Rust",
+      "total_stars": "134,268",
+      "stars_today": "1,065 stars today",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+    },
+    {
+      "rank": 6,
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "language": "Python",
+      "total_stars": "32,460",
+      "stars_today": "2,052 stars today",
+      "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "rank": 7,
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "language": "Go",
+      "total_stars": "97,360",
+      "stars_today": "635 stars today",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
+    },
+    {
+      "rank": 8,
+      "name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "language": "HTML",
+      "total_stars": "5,814",
+      "stars_today": "1,024 stars today",
+      "description": "Paused. Updates: thisnick.me/updates"
+    },
+    {
+      "rank": 9,
+      "name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "language": "JavaScript",
+      "total_stars": "70,136",
+      "stars_today": "313 stars today",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
+    },
+    {
+      "rank": 10,
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "language": "Python",
+      "total_stars": "90,014",
+      "stars_today": "403 stars today",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+    }
+  ]
+}
