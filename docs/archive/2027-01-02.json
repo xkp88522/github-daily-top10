@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:52:29+08:00",
+  "count": 10,
+  "repos": [
+    {
+      "rank": 1,
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "language": "Rust",
+      "total_stars": "10,007",
+      "stars_today": "1,564 stars today",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
+    },
+    {
+      "rank": 2,
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "language": "Shell",
+      "total_stars": "365,208",
+      "stars_today": "1,051 stars today",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "rank": 3,
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "language": "TypeScript",
+      "total_stars": "228,611",
+      "stars_today": "909 stars today",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+    },
+    {
+      "rank": 4,
+      "name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "language": "Go",
+      "total_stars": "7,089",
+      "stars_today": "124 stars today",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
+    },
+    {
+      "rank": 5,
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "language": "Rust",
+      "total_stars": "42,578",
+      "stars_today": "45 stars today",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware."
+    },
+    {
+      "rank": 6,
+      "name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "language": "Python",
+      "total_stars": "28,443",
+      "stars_today": "362 stars today",
+      "description": "See, listen, and speak while thinking and acting."
+    },
+    {
+      "rank": 7,
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "language": "TypeScript",
+      "total_stars": "56,569",
+      "stars_today": "444 stars today",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+    },
+    {
+      "rank": 8,
+      "name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "language": "Python",
+      "total_stars": "43,942",
+      "stars_today": "684 stars today",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
+    },
+    {
+      "rank": 9,
+      "name": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "language": "Go",
+      "total_stars": "12,736",
+      "stars_today": "144 stars today",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev"
+    },
+    {
+      "rank": 10,
+      "name": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "language": "Rust",
+      "total_stars": "73,711",
+      "stars_today": "161 stars today",
+      "description": "Truly independent web browser"
+    }
+  ]
+}
